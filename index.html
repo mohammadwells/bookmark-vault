@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bookmark Vault</title>
+<style>
+body{font-family:Arial;background:#f5f3ff;padding:25px}
+main{max-width:500px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#7c3aed;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#ede9fe;margin:9px 0}
+a{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<h1>Bookmark Vault</h1>
+<input id="title" placeholder="Website name">
+<input id="url" type="url" placeholder="https://example.com">
+<button id="add">Save Bookmark</button>
+<ul id="list"></ul>
+<p id="message"></p>
+</main>
+<script>
+const title=document.getElementById("title");
+const url=document.getElementById("url");
+const list=document.getElementById("list");
+const message=document.getElementById("message");
+let bookmarks=JSON.parse(localStorage.getItem("savedBookmarks")||"[]");
+
+function save(){
+localStorage.setItem("savedBookmarks",JSON.stringify(bookmarks));
+render();
+}
+function render(){
+list.innerHTML="";
+bookmarks.forEach((item,index)=>{
+const li=document.createElement("li");
+const link=document.createElement("a");
+link.textContent=item.title;
+link.href=item.url;
+link.target="_blank";
+link.rel="noopener noreferrer";
+const del=document.createElement("button");
+del.textContent="Remove";
+del.onclick=()=>{
+bookmarks.splice(index,1);
+save();
+};
+li.append(link,del);
+list.append(li);
+});
+}
+document.getElementById("add").onclick=()=>{
+const name=title.value.trim();
+let address;
+try{
+address=new URL(url.value.trim());
+}catch(e){
+message.textContent="Enter a valid website URL.";
+return;
+}
+if(!name||(address.protocol!=="http:"&&address.protocol!=="https:")){
+message.textContent="Enter a name and a valid HTTP or HTTPS URL.";
+return;
+}
+bookmarks.push({title:name,url:address.href});
+title.value="";
+url.value="";
+message.textContent="Bookmark saved.";
+save();
+};
+render();
+</script>
+</main>
+</body>
+</html>
