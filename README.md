@@ -1,1 +1,12 @@
-# bookmark-vault
+# Bookmark Vault
+
+A simple application for organizing website bookmarks.
+
+## Features
+- Add website links
+- Save bookmark titles
+- Organize saved links
+- Remove bookmarks
+
+## Purpose
+To help users manage useful web resources.
