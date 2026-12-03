@@ -10,3 +10,5 @@ A simple application for organizing website bookmarks.
 
 ## Purpose
 To help users manage useful web resources.
+## Usage
+Save useful website links and organize them for future reference.
