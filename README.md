@@ -12,3 +12,5 @@ A simple application for organizing website bookmarks.
 To help users manage useful web resources.
 ## Usage
 Save useful website links and organize them for future reference.
+## Example
+Save a useful programming tutorial for future reference.
