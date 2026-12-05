@@ -14,3 +14,5 @@ To help users manage useful web resources.
 Save useful website links and organize them for future reference.
 ## Example
 Save a useful programming tutorial for future reference.
+## Project Goals
+Make useful online resources easier to organize.
