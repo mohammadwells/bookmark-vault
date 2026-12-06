@@ -16,3 +16,6 @@ Save useful website links and organize them for future reference.
 Save a useful programming tutorial for future reference.
 ## Project Goals
 Make useful online resources easier to organize.
+## Key Benefits
+- Organized website bookmarks
+- Easy resource access
