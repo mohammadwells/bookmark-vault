@@ -19,3 +19,5 @@ Make useful online resources easier to organize.
 ## Key Benefits
 - Organized website bookmarks
 - Easy resource access
+## Future Improvements
+- Add bookmark tags and search options.
