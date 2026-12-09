@@ -21,3 +21,5 @@ Make useful online resources easier to organize.
 - Easy resource access
 ## Future Improvements
 - Add bookmark tags and search options.
+## Usage Tips
+Remove outdated or broken bookmarks regularly.
